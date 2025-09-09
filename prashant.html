@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prashant Yadav - Digital Marketing Expert</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FDFBF6; /* Creamy background */
+            color: #404040; /* Dark warm gray text */
+        }
+        .card-3d {
+            background: #FFFFFF;
+            border-radius: 1.5rem;
+            border: 1px solid #F0EFEF;
+            box-shadow: 0 8px 20px -8px rgba(180, 160, 130, 0.15);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .card-3d:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 30px -10px rgba(180, 160, 130, 0.2);
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #D97706, #EA580C); /* Warm orange/amber gradient */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .section-heading {
+            @apply text-3xl md:text-4xl font-bold text-center mb-12 text-stone-800;
+        }
+        .skill-bar-fill {
+            transition: width 0.8s ease-in-out;
+        }
+        .header-scrolled {
+            background-color: rgba(253, 251, 246, 0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            border-bottom: 1px solid #F0EFEF;
+        }
+        /* Subtle background animation for hero section */
+        @keyframes move-bg {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .animated-bg {
+            background: linear-gradient(120deg, #FDFBF6, #FEF8F0, #FDFBF6);
+            background-size: 200% 200%;
+            animation: move-bg 15s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header id="header" class="sticky top-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-wider text-stone-800">
+                Prashant<span class="gradient-text">Yadav</span>
+            </a>
+            <div class="hidden md:flex space-x-8 items-center text-stone-600 font-medium">
+                <a href="#about" class="hover:text-amber-600 transition-colors duration-300">About</a>
+                <a href="#services" class="hover:text-amber-600 transition-colors duration-300">Services</a>
+                <a href="#process" class="hover:text-amber-600 transition-colors duration-300">Process</a>
+                <a href="#portfolio" class="hover:text-amber-600 transition-colors duration-300">Portfolio</a>
+                <a href="#contact" class="bg-amber-600 hover:bg-amber-700 text-white font-semibold px-5 py-2 rounded-lg shadow-md hover:shadow-lg transition-all duration-300">Contact Me</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-stone-800">
+                <i data-lucide="menu" class="h-6 w-6"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur-sm px-6 pt-2 pb-4 space-y-2 border-t border-stone-200">
+            <a href="#about" class="block py-1 hover:text-amber-600 transition-colors duration-300 text-stone-600 font-medium">About</a>
+            <a href="#services" class="block py-1 hover:text-amber-600 transition-colors duration-300 text-stone-600 font-medium">Services</a>
+            <a href="#process" class="block py-1 hover:text-amber-600 transition-colors duration-300 text-stone-600 font-medium">Process</a>
+            <a href="#portfolio" class="block py-1 hover:text-amber-600 transition-colors duration-300 text-stone-600 font-medium">Portfolio</a>
+            <a href="#contact" class="block bg-amber-600 hover:bg-amber-700 text-white font-semibold px-4 py-2 rounded-lg text-center mt-2 transition-colors duration-300">Contact Me</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen flex items-center animated-bg relative overflow-hidden">
+             <div class="container mx-auto px-6 text-center z-10">
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-black uppercase mb-4 text-stone-800">
+                    Prashant Yadav
+                </h1>
+                <h2 class="text-2xl md:text-4xl font-bold gradient-text mb-8">
+                    Results-Driven Digital Marketing Strategist
+                </h2>
+                <p class="max-w-3xl mx-auto text-stone-600 md:text-lg mb-10">
+                    I specialize in scaling businesses with high-ROI campaigns across Google Ads, Meta Ads, and WhatsApp, backed by powerful SEO strategies to dominate organic search.
+                </p>
+                <div class="flex justify-center gap-4 flex-wrap">
+                    <a href="#portfolio" class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 px-8 rounded-full transition-transform transform hover:scale-105 duration-300 text-lg shadow-lg hover:shadow-xl">
+                        View My Work
+                    </a>
+                    <a href="#contact" class="bg-white hover:bg-stone-50 text-stone-700 font-bold py-3 px-8 rounded-full transition-all transform hover:scale-105 duration-300 text-lg border border-stone-200 shadow-md hover:shadow-lg">
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="py-20 md:py-32">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-16">
+                    <div class="md:w-1/3 text-center">
+                         <div class="relative w-64 h-64 mx-auto">
+                            <div class="absolute inset-0 bg-gradient-to-br from-amber-200 to-orange-400 rounded-full blur-2xl opacity-60"></div>
+                            <img src=".\assest\portfolio.png" alt="Prashant Yadav" class="relative rounded-full w-64 h-64 mx-auto border-4 border-white shadow-2xl">
+                         </div>
+                    </div>
+                    <div class="md:w-2/3">
+                        <h2 class="text-3xl md:text-4xl font-bold text-stone-800 mb-6">About <span class="gradient-text">Me</span></h2>
+                        <p class="text-stone-600 mb-4 text-lg">
+                            👨‍💻 Frontend Developer
+I’m Prashant Yadav, a frontend developer passionate about building clean, modern, and user-friendly web experiences. Skilled in HTML, CSS, JavaScript, React, and Bootstrap, I focus on creating responsive designs and seamless interfaces that not only look great but also deliver smooth performance. My goal is to craft digital products that engage users and bring ideas to life.
+                        </p>
+                        <p class="text-stone-600 mb-6 text-lg">
+                            📈 Digital Marketer
+Alongside development, I am also a certified digital marketer with expertise in designing and executing data-driven marketing strategies. From maximizing ROAS through high-performing PPC campaigns, to boosting brand presence via social media ads, to driving long-term growth with SEO, my approach is rooted in deep data analysis, continuous optimization, and measurable outcomes.
+                        </p>
+                        <div class="flex space-x-4">
+                            <a href="www.linkedin.com/in/prashant-yadav-27391532a/" target="_blank" class="text-stone-500 hover:text-amber-600"><i data-lucide="linkedin" class="w-8 h-8"></i></a>
+                             <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="hover:text-amber-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/></svg>
+                </a>
+                            <a href="mailto:yadavprashant53318@gmai.com" class="text-stone-500 hover:text-amber-600"><i data-lucide="mail" class="w-8 h-8"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 md:py-32 bg-stone-50/70">
+            <div class="container mx-auto px-6">
+                <h2 class="section-heading">My <span class="gradient-text">Services</span></h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Cards remain the same but will inherit updated .card-3d style -->
+                    <div class="card-3d p-8 text-center">
+                        <div class="mx-auto bg-blue-100 rounded-full h-20 w-20 flex items-center justify-center mb-6">
+                             <i data-lucide="volume-2" class="h-10 w-10 text-blue-600"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-stone-800">Google Ads</h3>
+                        <p class="text-stone-600">Precision-targeted Search, Display, YouTube, and Shopping campaigns designed to capture high-intent customers and maximize ROAS.</p>
+                    </div>
+                    <div class="card-3d p-8 text-center">
+                         <div class="mx-auto bg-indigo-100 rounded-full h-20 w-20 flex items-center justify-center mb-6">
+                             <i data-lucide="thumbs-up" class="h-10 w-10 text-indigo-600"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-stone-800">Meta Ads</h3>
+                        <p class="text-stone-600">Engaging Facebook & Instagram ad campaigns that leverage advanced audience targeting to drive brand awareness, leads, and sales.</p>
+                    </div>
+                    <div class="card-3d p-8 text-center">
+                         <div class="mx-auto bg-emerald-100 rounded-full h-20 w-20 flex items-center justify-center mb-6">
+                             <i data-lucide="message-circle" class="h-10 w-10 text-emerald-600"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-stone-800">WhatsApp Campaigns</h3>
+                        <p class="text-stone-600">Direct-to-customer engagement through strategic WhatsApp marketing for announcements, promotions, and personalized communication.</p>
+                    </div>
+                    <div class="card-3d p-8 text-center">
+                         <div class="mx-auto bg-amber-100 rounded-full h-20 w-20 flex items-center justify-center mb-6">
+                             <i data-lucide="search-check" class="h-10 w-10 text-amber-600"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-stone-800">SEO</h3>
+                        <p class="text-stone-600">Comprehensive on-page, off-page, and technical SEO to boost your organic visibility, drive qualified traffic, and secure top rankings.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- My Process Section -->
+        <section id="process" class="py-20 md:py-32">
+            <div class="container mx-auto px-6">
+                <h2 class="section-heading">My Strategic <span class="gradient-text">Process</span></h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                    <!-- Step 1 -->
+                    <div class="p-6">
+                        <div class="mx-auto bg-amber-100 text-amber-600 rounded-full h-20 w-20 flex items-center justify-center mb-4 text-3xl font-bold">1</div>
+                        <h3 class="text-xl font-bold mb-2 text-stone-800">Discovery & Research</h3>
+                        <p class="text-stone-600">We start by understanding your business, goals, and target audience, combined with deep competitor analysis.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="p-6">
+                        <div class="mx-auto bg-amber-100 text-amber-600 rounded-full h-20 w-20 flex items-center justify-center mb-4 text-3xl font-bold">2</div>
+                        <h3 class="text-xl font-bold mb-2 text-stone-800">Strategy & Planning</h3>
+                        <p class="text-stone-600">A custom, data-driven marketing plan is crafted, outlining the channels, budget, and KPIs for success.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="p-6">
+                        <div class="mx-auto bg-amber-100 text-amber-600 rounded-full h-20 w-20 flex items-center justify-center mb-4 text-3xl font-bold">3</div>
+                        <h3 class="text-xl font-bold mb-2 text-stone-800">Execution & Optimization</h3>
+                        <p class="text-stone-600">Campaigns are launched and continuously monitored, with real-time adjustments to maximize performance.</p>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="p-6">
+                        <div class="mx-auto bg-amber-100 text-amber-600 rounded-full h-20 w-20 flex items-center justify-center mb-4 text-3xl font-bold">4</div>
+                        <h3 class="text-xl font-bold mb-2 text-stone-800">Reporting & Scaling</h3>
+                        <p class="text-stone-600">You receive transparent reports on progress, and we use insights to scale successful strategies for further growth.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="py-20 md:py-32 bg-stone-50/70">
+            <div class="container mx-auto px-6">
+                <h2 class="section-heading">Success <span class="gradient-text">Stories</span></h2>
+                <div class="space-y-16">
+                    <div class="flex flex-col md:flex-row items-center gap-8 card-3d p-8 overflow-hidden">
+                        <div class="md:w-1/2">
+                            <img src=".\assest\ecomm.png" alt="E-commerce Project" class="rounded-lg">
+                        </div>
+                        <div class="md:w-1/2">
+                            <h3 class="text-2xl font-bold mb-2 text-stone-800">E-commerce Brand - Fashion</h3>
+                            <p class="text-blue-600 font-semibold mb-4">Services: Google Shopping & Meta Retargeting</p>
+                            <p class="text-stone-600 mb-6">The client wanted to increase their online sales and Return On Ad Spend (ROAS). I restructured their Google Shopping campaigns and launched dynamic retargeting ads on Facebook & Instagram.</p>
+                            <div class="grid grid-cols-2 gap-4 text-center">
+                                <div class="bg-stone-100/70 p-4 rounded-lg">
+                                    <p class="text-3xl font-bold gradient-text">+350%</p>
+                                    <p class="text-sm text-stone-500">Increase in ROAS</p>
+                                </div>
+                                <div class="bg-stone-100/70 p-4 rounded-lg">
+                                    <p class="text-3xl font-bold gradient-text">-40%</p>
+                                    <p class="text-sm text-stone-500">Cost Per Acquisition</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex flex-col md:flex-row-reverse items-center gap-8 card-3d p-8 overflow-hidden">
+                        <div class="md:w-1/2">
+                            <img src=".\assest\seo.png" alt="SaaS Project" class="rounded-lg">
+                        </div>
+                        <div class="md:w-1/2">
+                            <h3 class="text-2xl font-bold mb-2 text-stone-800">SaaS Company - B2B</h3>
+                            <p class="text-indigo-600 font-semibold mb-4">Services: SEO & Content Strategy</p>
+                            <p class="text-stone-600 mb-6">This B2B client aimed to improve organic search rankings for high-value keywords. I performed a full technical SEO audit and implemented a content strategy targeting long-tail keywords.</p>
+                             <div class="grid grid-cols-2 gap-4 text-center">
+                                <div class="bg-stone-100/70 p-4 rounded-lg">
+                                    <p class="text-3xl font-bold gradient-text">+200%</p>
+                                    <p class="text-sm text-stone-500">Organic Traffic (in 6 months)</p>
+                                </div>
+                                <div class="bg-stone-100/70 p-4 rounded-lg">
+                                    <p class="text-3xl font-bold gradient-text">Top 3</p>
+                                    <p class="text-sm text-stone-500">Ranking for 15+ Keywords</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-20 md:py-32 bg-stone-50/70">
+            <div class="container mx-auto px-6">
+                <h2 class="section-heading">What <span class="gradient-text">Clients</span> Say</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="card-3d p-8">
+                        <p class="text-stone-600 italic mb-4">"Prashant completely transformed our Google Ads account. Our leads have doubled, and our cost per lead is lower than it's ever been. A true professional!"</p>
+                        <p class="font-bold text-stone-800">Ankit Sharma</p>
+                        <p class="text-sm text-stone-500">Founder, Local Services Co.</p>
+                    </div>
+                     <div class="card-3d p-8">
+                        <p class="text-stone-600 italic mb-4">"The SEO work Prashant did for us was a game-changer. We're now ranking on the first page for keywords we never thought possible, and our organic traffic is booming."</p>
+                        <p class="font-bold text-stone-800">Priya Singh</p>
+                        <p class="text-sm text-stone-500">Marketing Head, Tech Innovators</p>
+                    </div>
+                     <div class="card-3d p-8">
+                        <p class="text-stone-600 italic mb-4">"Working with Prashant is a pleasure. He's not only an expert in Meta ads but also provides clear reports and strategic insights that have helped us grow our brand significantly."</p>
+                        <p class="font-bold text-stone-800">Rahul Verma</p>
+                        <p class="text-sm text-stone-500">CEO, D2C Lifestyle Brand</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 md:py-32">
+            <div class="container mx-auto px-6">
+                <div class="max-w-2xl mx-auto card-3d p-8">
+                    <h2 class="section-heading !mb-4">Let's <span class="gradient-text">Connect</span></h2>
+                    <p class="text-center text-lg text-stone-600 mb-8">Have a project in mind or want to discuss how I can help your business grow? Send me a message or connect with me on WhatsApp.</p>
+                    <form action="#" method="POST">
+                        <div class="mb-4">
+                            <label for="name" class="block mb-2 text-sm font-medium text-stone-700">Your Name</label>
+                            <input type="text" id="name" class="bg-stone-50 border border-stone-300 text-stone-900 text-sm rounded-lg focus:ring-amber-500 focus:border-amber-500 block w-full p-2.5" placeholder="John Doe" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block mb-2 text-sm font-medium text-stone-700">Your Email</label>
+                            <input type="email" id="email" class="bg-stone-50 border border-stone-300 text-stone-900 text-sm rounded-lg focus:ring-amber-500 focus:border-amber-500 block w-full p-2.5" placeholder="name@example.com" required>
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block mb-2 text-sm font-medium text-stone-700">Your Message</label>
+                            <textarea id="message" rows="4" class="bg-stone-50 border border-stone-300 text-stone-900 text-sm rounded-lg focus:ring-amber-500 focus:border-amber-500 block w-full p-2.5" placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 px-8 rounded-full transition-transform transform hover:scale-105 duration-300 text-lg w-full md:w-auto shadow-lg hover:shadow-xl">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                    <div class="text-center mt-8">
+                         <p class="text-stone-500 mb-4">Or reach me directly:</p>
+                        <a href="https://wa.me/917310676695" target="_blank" class="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 px-8 rounded-full transition-transform transform hover:scale-105 duration-300 text-lg shadow-lg hover:shadow-xl">
+                            <i data-lucide="message-circle" class="w-6 h-6"></i>
+                            Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-stone-200">
+        <div class="container mx-auto px-6 py-6 text-center text-stone-500">
+            <p>&copy; 2025 Prashant Yadav. All Rights Reserved.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="https://www.linkedin.com/" target="_blank" class="hover:text-amber-600"><i data-lucide="linkedin" class="w-6 h-6"></i></a>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="hover:text-amber-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/></svg>
+                </a>
+                <a href="mailto:prashant.yadav@example.com" class="hover:text-amber-600"><i data-lucide="mail" class="w-6 h-6"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+        
+        // Header style change on scroll
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('header-scrolled');
+            } else {
+                header.classList.remove('header-scrolled');
+            }
+        });
+    </script>
+
+</body>
+</html>
+
